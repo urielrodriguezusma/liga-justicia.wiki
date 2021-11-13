@@ -1,3 +1,3 @@
-## Contactos
+### [Instalaciones](Instalaciones)
 
-## Home
+### [Home](Home)
